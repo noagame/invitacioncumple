@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>80 Años - Patricia Angélica (Pachito)</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="ubicacion.js">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Pacifico&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+<body class="min-h-screen flex items-center justify-center p-4 sm:p-8">
+    <div class="grain-texture"></div>
+
+    <!-- Decoraciones Atómicas -->
+    <div class="atomic-star top-10 left-10 hidden md:block">
+        <svg width="60" height="60" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l2.5 9.5L24 12l-9.5 2.5L12 24l-2.5-9.5L0 12l9.5-2.5z"/></svg>
+    </div>
+    <div class="atomic-star bottom-10 right-10 hidden md:block">
+        <svg width="100" height="100" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l2.5 9.5L24 12l-9.5 2.5L12 24l-2.5-9.5L0 12l9.5-2.5z"/></svg>
+    </div>
+
+    <div class="max-w-3xl w-full retro-card p-6 sm:p-12 vintage-border relative overflow-hidden">
+        
+        <!-- Header -->
+        <header class="text-center mb-10">
+            <div class="flex justify-center mb-6">
+                <div class="vinyl-record shadow-xl">
+                    <div class="record-label flex items-center justify-center">
+                        <span class="text-[8px] text-white font-bold uppercase tracking-tighter text-center leading-none">Pachito<br>Hits</span>
+                    </div>
+                </div>
+            </div>
+            
+            <h2 class="uppercase tracking-[0.3em] text-sm sm:text-base font-bold text-gray-600 mb-2">¡Una noche para recordar!</h2>
+            <h1 class="font-serif text-5xl sm:text-7xl text-gray-900 leading-tight">80 Años</h1>
+            <div class="h-1 w-32 bg-gold mx-auto my-4 bg-[#C5A059]"></div>
+            
+            <p class="font-script text-3xl sm:text-4xl text-[#A63D40] mb-1">Patricia Angélica Siefert Jara</p>
+            <div class="aka-badge font-bold tracking-widest uppercase">A.K.A Pachito</div>
+        </header>
+
+        <!-- Detalles -->
+        <main class="grid grid-cols-1 md:grid-cols-2 gap-8 text-center md:text-left border-t border-b border-gray-200 py-10">
+            <div>
+                <h3 class="font-bold text-lg uppercase tracking-widest text-[#C5A059] mb-4">¿Cuándo?</h3>
+                <p class="text-3xl font-serif text-[#A63D40]">24 de Enero</p>
+                <p class="text-lg mt-2 font-semibold">Gran Celebración</p>
+                <p class="text-lg">Desde las <span class="font-bold">14:00 PM</span></p>
+                <p class="text-lg">Hasta las <span class="font-bold">02:00 AM</span></p>
+            </div>
+            
+            <div>
+                <h3 class="font-bold text-lg uppercase tracking-widest text-[#C5A059] mb-4">¿Dónde?</h3>
+                <p class="text-xl leading-relaxed">
+                    Luis Durand 03057<br>
+                    Depto 201 E<br>
+                    <span class="italic text-gray-600">Condominio Parque Durand</span><br>
+                    <strong>Quincho 2</strong>
+                </p>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="mt-10 text-center">
+            <p class="italic text-gray-700 mb-6 text-lg">
+                "Ochenta años de historias, risas y baile. ¡Te esperamos para seguir sumando recuerdos!"
+            </p>
+            
+            <button onclick="verMapa()" class="inline-block bg-[#1A1A1B] text-white px-8 py-3 rounded-full font-bold uppercase tracking-widest hover:bg-[#A63D40] transition-transform active:scale-95 shadow-lg flex items-center justify-center mx-auto gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                Ver Ubicación en Mapa
+            </button>
+            
+            <p class="text-xs mt-4 text-gray-400 uppercase tracking-widest">Temuco, Chile</p>
+        </footer>
+
+        <!-- Esquina decorativa -->
+        <div class="absolute -bottom-10 -right-10 w-32 h-32 bg-[#C5A059] rotate-45 opacity-20"></div>
+    </div>
+</body>
+</html>

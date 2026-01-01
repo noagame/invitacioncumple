@@ -1,0 +1,82 @@
+:root {
+    --vintage-cream: #FDF5E6;
+    --vintage-gold: #C5A059;
+    --vintage-red: #A63D40;
+    --vinyl-black: #1A1A1B;
+}
+
+body {
+    background-color: var(--vintage-cream);
+    font-family: 'Montserrat', sans-serif;
+    color: var(--vinyl-black);
+    overflow-x: hidden;
+}
+
+.vintage-border {
+    border: 8px double var(--vintage-gold);
+}
+
+.font-script {
+    font-family: 'Pacifico', cursive;
+}
+
+.font-serif {
+    font-family: 'Playfair Display', serif;
+}
+
+.retro-card {
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 20px 20px 0px rgba(197, 160, 89, 0.2);
+    position: relative;
+}
+
+.vinyl-record {
+    width: 150px;
+    height: 150px;
+    background: radial-gradient(circle at center, #333 0%, #111 40%, #222 41%, #111 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: spin 10s linear infinite;
+    border: 4px solid #000;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.record-label {
+    width: 50px;
+    height: 50px;
+    background: var(--vintage-red);
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+.atomic-star {
+    position: absolute;
+    color: var(--vintage-gold);
+    opacity: 0.5;
+}
+
+.grain-texture {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    pointer-events: none;
+    z-index: 50;
+    opacity: 0.05;
+    background-image: url('data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjAwIDIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8ZmlsdGVyIGlkPSdub2lzZSc+CiAgICA8ZmVUdXJidWxlbmNlIHR5cGU9J2ZyYWN0YWxOb2lzZScgYmFzZUZyZXF1ZW5jeT0nMC42NScgbnVtT2N0YXZlcz0nMyIgc3RpdGNoVGlsZXM9J3N0aXRjaCcvPgogIDwvZmlsdGVyPgogIDxyZWN0IHdpZHRoPScxMDAlJyBoZWlnaHQ9JzEwMCUnIGZpbHRlcj0ndXJsKCNub2lzZSknLz4KPC9zdmc+');
+}
+
+.aka-badge {
+    display: inline-block;
+    background: var(--vinyl-black);
+    color: white;
+    padding: 2px 12px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    transform: rotate(-2deg);
+    margin-top: 0.5rem;
+}
